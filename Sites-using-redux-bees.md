@@ -1,4 +1,4 @@
-If you use Recompose, don't be shy – [edit this page!](https://github.com/cantierecreativo/redux-bees/wiki/Sites-Using-Recompose/_edit)
+If you use redux-bees, don't be shy – [edit this page!](https://github.com/cantierecreativo/redux-bees/wiki/Sites-Using-redux-bees/_edit)
 
 ### Organizations
 
